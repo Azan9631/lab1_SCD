@@ -1,7 +1,7 @@
 package simpleCalculator;
 
 
-import java.util.Scanner;
+import java.util.*;
 
 public class Main {
 
@@ -50,3 +50,4 @@ public class Main {
         sc.close();
     }
 }
+
